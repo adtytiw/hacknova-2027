@@ -45,8 +45,8 @@ export const schedule: ScheduleDay[] = [
         title: "Team Registration & Initial Idea Submission (PPT) Opens",
       },
       {
-        start: "10 Dec 2026",
-        end: "10 Dec 2026",
+        start: "25 Dec 2026",
+        end: "25 Dec 2026",
         type: "talk",
         title: "Last Date for Registration & Idea Submission",
       },
@@ -59,19 +59,19 @@ export const schedule: ScheduleDay[] = [
     ],
   },
   {
-    date: "2026-12-11",
+    date: "2027-01-16",
     label: "Mentoring",
     value: "mentoring",
     sessions: [
       {
-        start: "11 Dec 2026",
-        end: "11 Dec 2026",
+        start: "16 Jan 2027",
+        end: "16 Jan 2027",
         type: "fireside",
         title: "Mentoring Session 1",
       },
       {
-        start: "22 Dec 2026",
-        end: "22 Dec 2026",
+        start: "23 Jan 2027",
+        end: "23 Jan 2027",
         type: "fireside",
         title: "Mentoring Session 2",
       },
